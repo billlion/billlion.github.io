@@ -24,7 +24,7 @@ My research connects analysis, inverse problems and practical imaging. Current t
 
 ## Projects and collaborations
 
-The site will bring together funded programmes such as **NOVO** and **CIL**, alongside longer-running collaborations including the metal-detection work with Paul Ledger. See the [projects overview](/projects/).
+The site brings together funded research programmes such as [NOVO](https://www.novo-project.eu/) and the wider [CCPi](https://www.ccpi.ac.uk/), including its [Core Imaging Library (CIL)](https://www.ccpi.ac.uk/cil/), alongside collaborations such as the metal-detection work with Paul Ledger. See the [projects overview](/projects/).
 
 ## Publications and software
 
