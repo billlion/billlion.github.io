@@ -28,4 +28,4 @@ The site brings together funded research programmes such as [NOVO](https://www.n
 
 ## Publications and software
 
-The [curated bibliography](https://github.com/billlion/lionheartbibliography) is maintained separately. Research code and reproducible tools are collected on the [software page](/software/) and in my [GitHub repositories](https://github.com/billlion).
+The [publications page](/publications/) links to my curated bibliography, annotated research guide, Google Scholar profile and ORCID. Research code and reproducible tools are collected on the [software page](/software/) and in my [GitHub repositories](https://github.com/billlion).

@@ -6,7 +6,7 @@ main:
     url: /projects/
 
   - title: "Publications"
-    url: https://github.com/billlion/lionheartbibliography
+    url: /publications/
 
   - title: "Software"
     url: /software/
